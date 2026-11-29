@@ -1,4 +1,3 @@
-
 import json
 import logging
 import re
@@ -151,6 +150,16 @@ def search(term):
                         "itemId_type": type(item.get("itemId")).__name__
                     })
 
+                continue
+
+            # Sherpa: alleen advertenties uit zakelijke-goederen toelaten.
+            # Alle andere modellen blijven ongewijzigd zoeken.
+            if (
+                model == "Sherpa"
+                and not listing_url.startswith(
+                    "https://www.2dehands.be/v/zakelijke-goederen/"
+                )
+            ):
                 continue
 
             results.append({
