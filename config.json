@@ -1,3 +1,4 @@
+
 {
   "models": {
     "Kubota U10-3": [
@@ -61,8 +62,6 @@
       "Hitachi ZX10U-3",
       "Hitachi ZX10U-6",
       "Hitachi ZX 10 U"
-  
-  
     ],
     "Takeuchi TB108": [
       "Takeuchi TB108",
@@ -96,7 +95,6 @@
     "Kobelco SK10SR": [
       "Kobelco SK10SR",
       "Kobelco SK 10 SR"
-
     ],
     "IHI 9VX": [
       "IHI 9VX",
@@ -119,7 +117,6 @@
       "Eurocomach ES10 ZT",
       "Eurocomach ES10",
       "Eurocomach 10ZT"
-
     ],
     "Micrograver algemeen": [
       "micro graafmachine",
@@ -137,6 +134,23 @@
       "mini pelle 1200 kg",
       "compacte graafmachine",
       "compact excavator"
+    ],
+    "PlayStation 5": [
+      "PlayStation 5",
+      "Playstation5",
+      "PlayStation5",
+      "PS5 Pro",
+      "PlayStation 5 Pro",
+      "PS5 Slim",
+      "PlayStation 5 Slim",
+      "PS5 Digital Edition",
+      "PlayStation 5 Digital Edition",
+      "PS5 Disc Edition",
+      "PlayStation 5 Disc Edition",
+      "PS5 console",
+      "PS5 bundel",
+      "PS5 bundle",
+      "PS5"
     ]
   },
   "sites": [
